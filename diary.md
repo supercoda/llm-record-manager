@@ -12,3 +12,5 @@
    1. For this implementation, I’ve followed a fat-service, thin-controller approach. Controllers are intentionally kept lightweight and focused solely on handling HTTP concerns, while business and orchestration logic resides in the service layer. This separation improves testability, promotes reuse of core logic, and keeps the overall architecture easier to maintain and evolve.
 5. Vitest vs Jest
    1. I chose Vitest over Jest to reduce configuration complexity, and improve test performance and developer experience. Vitest provides a Jest-compatible API while offering faster execution, first-class TypeScript support, and an ESM-first architecture.
+6. Using confirm() instead of building confirmation modal
+   1. I intentionally used the native confirm() modal to avoid overengineering at this stage and to keep the implementation lightweight and focused on core functionality. While this isn’t the ideal long-term UX solution, it provides a pragmatic baseline and can be iterated on or replaced with a more robust, custom modal given additional time or evolving requirements.
